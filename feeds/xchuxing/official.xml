@@ -4,10 +4,21 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:09:23 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 17:01:42 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 574期：大个动态体验智界 RX]]></title>
+            <description><![CDATA[智界 RX 的底盘体验深得我心，舒适模式能够给到你一定的舒适性，而在运动模式下有足够硬。
+
+当你在路上左右逢源和跑山的时候，就能够明显感受到较硬的悬架开起来多么的顺心如意。
+
+但是吧，这次试驾的这个版本，在加速踏板的调校上稍微还需要优化一下，初段感觉并不是那么跟脚。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/11/27/bf349202611271408397573.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/30106</link>
+            <guid isPermaLink="false">xchuxing:2:30106</guid>
+            <pubDate>Sun, 29 Nov 2026 16:01:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[科技越野 百万信赖 长城坦克举办百万用户庆典 27款长城坦克400同步上市]]></title>
             <description><![CDATA[11月28日，长城坦克品牌全球百万用户庆典日暨27款长城坦克400上市发布会在广州车展举行。长城坦克仅用6年时间成长为全球最快、中国唯一达成百万的高端越野品牌，<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/11/29/eaefb202611291139577817.jpg">]]></description>
@@ -84,13 +95,6 @@
             <link>https://www.xchuxing.com/video/30281</link>
             <guid isPermaLink="false">xchuxing:2:30281</guid>
             <pubDate>Sat, 28 Nov 2026 14:19:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行视频 579期：静态体验比亚迪海洋网海鲸]]></title>
-            <description><![CDATA[2026 广州车展上，比亚迪海洋网正式带来了旗下首款 MPV 车型——比亚迪海鲸，新车基于下一代 MPV 专属平台开发，本期视频就和大家聊一聊。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/11/28/f9175202611281602329920.jpg">]]></description>
-            <link>https://www.xchuxing.com/video/30245</link>
-            <guid isPermaLink="false">xchuxing:2:30245</guid>
-            <pubDate>Sat, 28 Nov 2026 08:14:40 GMT</pubDate>
         </item>
     </channel>
 </rss>
