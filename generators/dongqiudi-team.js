@@ -85,7 +85,14 @@ function articleSummary(item) {
 
 function articleImage(item) {
     const value = [item?.cover, item?.cover_url, item?.cover_path, item?.image, item?.image_url, item?.thumbnail, item?.thumb, item?.pic].find((x) => typeof x === 'string' && x.trim());
-    return absoluteUrl(value || '');
+    const url = absoluteUrl(value || '');
+    if (!url) return '';
+
+    const image = new URL(url);
+    if (image.hostname !== 'bdimg7.qunliao.info' || !image.pathname.startsWith('/fastdfs')) return url;
+
+    image.pathname = image.pathname.replace('/280x210/crop/-/', '/800x600/crop/-/');
+    return image.href;
 }
 
 function articleDate(item) {
