@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 18:32:34 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 00:48:37 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 582期：静态体验阿维塔T09]]></title>
+            <description><![CDATA[阿维塔 T09——阿维塔首款 9 系旗舰 SUV，这个节点带来一台大六座 SUV 又有怎样的表现？主打设计的阿维塔又能否解决大六座的空间问题？<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/06/254e8202612062250183427.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/30798</link>
+            <guid isPermaLink="false">xchuxing:2:30798</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[新出行视频 581期：大个动态体验 2027 款岚图泰山]]></title>
             <description><![CDATA[2027 款岚图泰山，目前只有纯电版车型，开起来在底盘方面的表现，跟支持插混版车型的体验基本一致。
@@ -90,13 +97,6 @@
             <link>https://www.xchuxing.com/article/181324</link>
             <guid isPermaLink="false">xchuxing:1:181324</guid>
             <pubDate>Thu, 03 Dec 2026 05:13:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[疑似蔚来三代ET5T外观曝光，这个尾灯你觉得颜值如何～]]></title>
-            <description><![CDATA[[投票选项] 好看<br><br>[投票选项] 不好看<br><br>[投票选项] 其他想法，评论区留言]]></description>
-            <link>https://www.xchuxing.com/vote/2314</link>
-            <guid isPermaLink="false">xchuxing:7:2314</guid>
-            <pubDate>Thu, 03 Dec 2026 02:40:21 GMT</pubDate>
         </item>
     </channel>
 </rss>
