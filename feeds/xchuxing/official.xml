@@ -4,10 +4,19 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 13:54:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 18:45:53 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 589期：大个动态体验宝马新世代 iX3]]></title>
+            <description><![CDATA[宝马新世代 iX3 开起来真的太棒了，能够感受到人车合一的感觉，能够把你想要实现的驾驶动作都精准的给做出来。
+
+并且开启 B 档后，控制这台车真的非常轻松。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/17/07b58202612171328578978.png">]]></description>
+            <link>https://www.xchuxing.com/video/31153</link>
+            <guid isPermaLink="false">xchuxing:2:31153</guid>
+            <pubDate>Thu, 17 Dec 2026 16:01:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[限时权益价 10.99-12.99 万元 一汽-大众 ID. AURA L5 上市]]></title>
             <description><![CDATA[12 月 17 日，一汽-大众 ID. AURA L5 正式上市。新车共推出 3 款配置，限时权益价 10.99-12.99 万元。上市权益方面，一汽-大众 I<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/17/0d505202612172116184425.jpg">]]></description>
@@ -84,15 +93,6 @@
             <link>https://www.xchuxing.com/article/181863</link>
             <guid isPermaLink="false">xchuxing:1:181863</guid>
             <pubDate>Wed, 16 Dec 2026 11:08:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行视频 587期：超 3000km 深度体验智界 V9]]></title>
-            <description><![CDATA[这次，我是开着智界 V9 来了趟环福建游，加上回深圳还给智界 V9 测了个续航，所以整体体验已经超过了 3000km，可以说是一次非常深度的感受。
-
-我真心觉得智界 V9 这款 MPV 各方面的表现都还不错，就是还有一点点小细节能再优化下就更好了。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/09/82baa202612091550398564.jpg">]]></description>
-            <link>https://www.xchuxing.com/video/30891</link>
-            <guid isPermaLink="false">xchuxing:2:30891</guid>
-            <pubDate>Tue, 15 Dec 2026 16:01:01 GMT</pubDate>
         </item>
     </channel>
 </rss>
