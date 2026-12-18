@@ -4,10 +4,28 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 01:52:35 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 07:32:48 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[【投票】全新ET5T 单/双电机，你会怎么选？]]></title>
+            <description><![CDATA[蔚来 ET5T 提供后驱、四驱两种驱动版本。后驱版即单电机版本，这也是蔚来品牌首次推出单电机车型
+
+四驱版前/后电机最大功率 180/300kW，百公里加速 3.7s，较上一代车型快了 0.3s；后驱版最大功率 300kW，百公里加速时间不到 6s
+
+你会选择单电机还是双电机 ？一起来投个票吧！<br><br>[投票选项] 后驱单电机版 最大功率 300kW<br><br>[投票选项] 四驱普通版 前/后电机最大功率 180/300kW<br><br>[投票选项] 四驱特别版 前/后电机最大功率 180/300kW]]></description>
+            <link>https://www.xchuxing.com/vote/2320</link>
+            <guid isPermaLink="false">xchuxing:7:2320</guid>
+            <pubDate>Fri, 18 Dec 2026 02:59:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[实锤！ET5T 单电机来了，续航超 800km，你怎么看？]]></title>
+            <description><![CDATA[[投票选项] 支持！单电机长续航很适合旅行车，门槛更低<br><br>[投票选项] 单 / 双电机双版本可选最合理<br><br>[投票选项] 观望，要看最终定价和实车表现<br><br>[投票选项] 其他想法，评论区留言]]></description>
+            <link>https://www.xchuxing.com/vote/2318</link>
+            <guid isPermaLink="false">xchuxing:7:2318</guid>
+            <pubDate>Fri, 18 Dec 2026 02:18:04 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[蔚来新ET5T丨全网最关心的五个问题]]></title>
             <description><![CDATA[全网最关心系列，第三代ET5T，蔚来的新王炸，这车你们品一下。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/18/e8f6f202612180916434391.jpg">]]></description>
@@ -79,20 +97,6 @@
             <link>https://www.xchuxing.com/vote/2317</link>
             <guid isPermaLink="false">xchuxing:7:2317</guid>
             <pubDate>Thu, 17 Dec 2026 09:08:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行图文详解 276期：蔚来全新 ET5T 官图解析 2.0]]></title>
-            <description><![CDATA[距离 12 月 19 日的 NIO Day 2026 越来越近，蔚来全新 ET5T 的预热正稳步推进。继外观官图正式发布后，官方又放出内饰细节，每天一个新角度的<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/16/aae97202612161646457240.png">]]></description>
-            <link>https://www.xchuxing.com/article/181790</link>
-            <guid isPermaLink="false">xchuxing:1:181790</guid>
-            <pubDate>Wed, 16 Dec 2026 16:07:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[限时售价 13.47 万元 埃安 Ray 7 推出新车型]]></title>
-            <description><![CDATA[12 月 16 日，埃安 Ray 7 推出 702 后驱 EMB 宁德版，上市限时价 13.47 万元。权益方面，埃安 Ray 7 可享定金膨胀礼、Ray 尝鲜<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/16/959f9202612162155105213.png">]]></description>
-            <link>https://www.xchuxing.com/article/181874</link>
-            <guid isPermaLink="false">xchuxing:1:181874</guid>
-            <pubDate>Wed, 16 Dec 2026 14:04:07 GMT</pubDate>
         </item>
     </channel>
 </rss>
