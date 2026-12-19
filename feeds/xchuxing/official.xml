@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 07:15:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 13:26:51 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[整车购买价 27.88-31.88 万元 全新 ET5T 开启预订]]></title>
+            <description><![CDATA[12 月 19 日，全新 ET5T 开启预订。新车共推出 3 款配置，整车购买 27.88-31.88 万元；电池租用方式购买 17.08-21.08 万元。全<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/19/b6070202612192050269657.jpg">]]></description>
+            <link>https://www.xchuxing.com/article/182028</link>
+            <guid isPermaLink="false">xchuxing:1:182028</guid>
+            <pubDate>Sat, 19 Dec 2026 12:59:06 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[蔚来三代ET5T将有三个版本可供选择，你更倾向选择哪个版本？]]></title>
             <description><![CDATA[[投票选项] 长续航豪华版<br><br>[投票选项] 高性能签名版<br><br>[投票选项] 等高线特别版<br><br>[投票选项] 其它｜评论区交流]]></description>
@@ -84,13 +91,6 @@
             <link>https://www.xchuxing.com/article/181953</link>
             <guid isPermaLink="false">xchuxing:1:181953</guid>
             <pubDate>Fri, 18 Dec 2026 08:23:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[申报目录 | CLTC 纯电续航 405km smart 精灵 #2 BRABUS 版续航信息曝光]]></title>
-            <description><![CDATA[在工信部第三十八批减免车辆购置税的新能源汽车车型目录，我们发现了 smart 精灵 #2 BRABUS 版续航信息。新车搭载 35.8kWh 电池组，CLTC<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/18/65ce2202612181618363088.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/181951</link>
-            <guid isPermaLink="false">xchuxing:1:181951</guid>
-            <pubDate>Fri, 18 Dec 2026 08:20:39 GMT</pubDate>
         </item>
     </channel>
 </rss>
