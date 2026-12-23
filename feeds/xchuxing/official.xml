@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 14:31:50 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 20:19:46 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[蔚来与宁德时代深化战略合作]]></title>
+            <description><![CDATA[日前，蔚来与宁德时代举行全面深化战略合作签约仪式，双方将在大圆柱电池、换电业务及电池长寿命技术三个领域深化合作。其中，大圆柱电池将成为双方下一阶段的重点合作方向<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/23/7f63320261223223738546.jpg">]]></description>
+            <link>https://www.xchuxing.com/article/182252</link>
+            <guid isPermaLink="false">xchuxing:1:182252</guid>
+            <pubDate>Wed, 23 Dec 2026 14:43:25 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[极氪发布 001 蝙蝠侠限量套装官图]]></title>
             <description><![CDATA[日前，极氪官方发布了极氪 001 蝙蝠侠限量套装的相关信息。此次推出的限量套装以 DC 经典超级英雄蝙蝠侠为设计灵感，采用黑黄撞色设计，并针对车辆外观、内饰以及<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/23/80e90202612232225421002.jpg">]]></description>
@@ -87,13 +94,6 @@
             <link>https://www.xchuxing.com/article/182212</link>
             <guid isPermaLink="false">xchuxing:1:182212</guid>
             <pubDate>Tue, 22 Dec 2026 14:46:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[电动车 10% 关税暂缓至 2029 年 欧盟与英国正式达成协议]]></title>
-            <description><![CDATA[日前，欧盟与英国终于就电动车和电池原产地规则达成过渡安排。双方通过一项新决定，通过放宽 电动汽车 和电池原产地规则核算和证明方式，为车企提供额外的过渡空间，以降<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/22/059f6202612222242139647.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/182211</link>
-            <guid isPermaLink="false">xchuxing:1:182211</guid>
-            <pubDate>Tue, 22 Dec 2026 14:43:36 GMT</pubDate>
         </item>
     </channel>
 </rss>
