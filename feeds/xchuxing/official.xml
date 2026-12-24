@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 14:32:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 20:23:21 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行图文详解 278期：一文看懂蔚来全新 ET5T 对比老款的核心升级点]]></title>
+            <description><![CDATA[作为国内纯电旅行车的代表之一，蔚来 ET5T 凭借出色的设计与均衡的产品力，一直是不少旅行车爱好者的首选。而在刚刚落幕的 NIO Day 2026 上，全新 E<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/24/611c5202612241948253951.png">]]></description>
+            <link>https://www.xchuxing.com/article/182220</link>
+            <guid isPermaLink="false">xchuxing:1:182220</guid>
+            <pubDate>Thu, 24 Dec 2026 16:10:13 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[小米子公司 7.79 亿港元入股中创新航]]></title>
             <description><![CDATA[据港交所公告，中创新航于 12 月 23 日交易时段后与小米集团全资子公司 Green Better Limited 订立认购协议，拟按每股 10.55 港元配<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/24/230ae202612242126347806.png">]]></description>
@@ -84,13 +91,6 @@
             <link>https://www.xchuxing.com/video/31440</link>
             <guid isPermaLink="false">xchuxing:2:31440</guid>
             <pubDate>Wed, 23 Dec 2026 10:24:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[全新蔚来ET5T，极夜黑/月辉银两大热门外观色，搭配什么内饰色好看？]]></title>
-            <description><![CDATA[[投票选项] 极夜黑×电驭紫<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/dbd47202612231657481695.jpg"><br><br>[投票选项] 极夜黑×乔戈里灰<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/54c73202612231657529092.jpg"><br><br>[投票选项] 极夜黑×峡湾蓝<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/ce279202612231657541208.jpg"><br><br>[投票选项] 极夜黑×珍珠贝<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/49d20202612231657575718.jpg"><br><br>[投票选项] 月辉银×电驭紫<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/74bb1202612231658441117.jpg"><br><br>[投票选项] 月辉银×乔戈里灰<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/06e0b202612231658479063.jpg"><br><br>[投票选项] 月辉银×峡湾蓝<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/72be620261223165848121.jpg"><br><br>[投票选项] 月辉银×珍珠贝<br><img src="https://s1.xchuxing.com/xchuxing/vote/2026/12/23/d18d7202612231658517508.jpg">]]></description>
-            <link>https://www.xchuxing.com/vote/2325</link>
-            <guid isPermaLink="false">xchuxing:7:2325</guid>
-            <pubDate>Wed, 23 Dec 2026 08:59:32 GMT</pubDate>
         </item>
     </channel>
 </rss>
