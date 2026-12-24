@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 00:34:23 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 06:55:23 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 595期：补齐智能板块后，与众07想重新定义合资纯电？]]></title>
+            <description><![CDATA[十万元级别车型搭载的高阶辅助驾驶是配置噱头？还是真的好用？本期视频我们就找来大众安徽最新推出的与众 07，看看补齐智能板块后，与众07 表现到底如何？<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/24/28a80202612241015393472.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/31468</link>
+            <guid isPermaLink="false">xchuxing:2:31468</guid>
+            <pubDate>Thu, 24 Dec 2026 06:53:18 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[新出行视频 594期：动态试驾奕境X9 纯电版]]></title>
             <description><![CDATA[奕境X9 作为奕境品牌的第一款产品，用时 60 天交付超 1 万辆，增程能取得这个成绩确实不错。所以，在广州车展上他们还带来了纯电版，本期视频我们就来看看奕境X9 纯电版的空间、辅助驾驶以及驾控表现如何？<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/23/c2e8a202612231732388109.jpg">]]></description>
@@ -87,13 +94,6 @@
             <link>https://www.xchuxing.com/article/182150</link>
             <guid isPermaLink="false">xchuxing:1:182150</guid>
             <pubDate>Tue, 22 Dec 2026 15:53:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Stellantis 退出 2027 年 CES]]></title>
-            <description><![CDATA[据彭博社报道，Stellantis 取消参加全球规模较大的科技展 CES 2027，这是首席执行官安东尼奥·菲洛萨（Antonio Filosa）控制成本举措的<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/22/84269202612222256128861.png">]]></description>
-            <link>https://www.xchuxing.com/article/182214</link>
-            <guid isPermaLink="false">xchuxing:1:182214</guid>
-            <pubDate>Tue, 22 Dec 2026 14:57:41 GMT</pubDate>
         </item>
     </channel>
 </rss>
