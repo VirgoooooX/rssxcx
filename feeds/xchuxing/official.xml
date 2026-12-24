@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 20:19:46 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 00:34:23 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 594期：动态试驾奕境X9 纯电版]]></title>
+            <description><![CDATA[奕境X9 作为奕境品牌的第一款产品，用时 60 天交付超 1 万辆，增程能取得这个成绩确实不错。所以，在广州车展上他们还带来了纯电版，本期视频我们就来看看奕境X9 纯电版的空间、辅助驾驶以及驾控表现如何？<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/23/c2e8a202612231732388109.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/31437</link>
+            <guid isPermaLink="false">xchuxing:2:31437</guid>
+            <pubDate>Thu, 24 Dec 2026 00:04:25 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[蔚来与宁德时代深化战略合作]]></title>
             <description><![CDATA[日前，蔚来与宁德时代举行全面深化战略合作签约仪式，双方将在大圆柱电池、换电业务及电池长寿命技术三个领域深化合作。其中，大圆柱电池将成为双方下一阶段的重点合作方向<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/23/7f63320261223223738546.jpg">]]></description>
@@ -87,13 +94,6 @@
             <link>https://www.xchuxing.com/article/182214</link>
             <guid isPermaLink="false">xchuxing:1:182214</guid>
             <pubDate>Tue, 22 Dec 2026 14:57:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[一汽-大众 CSP 项目启动]]></title>
-            <description><![CDATA[日前，一汽-大众国家级领航工厂启航暨全新高端新能源项目启动仪式在长春基地隆重举行，该项目标志着一汽-大众长春基地在油、电、混、智协同转型上迈出了具有里程碑意义的<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/22/12126202612222244293454.png">]]></description>
-            <link>https://www.xchuxing.com/article/182212</link>
-            <guid isPermaLink="false">xchuxing:1:182212</guid>
-            <pubDate>Tue, 22 Dec 2026 14:46:14 GMT</pubDate>
         </item>
     </channel>
 </rss>
