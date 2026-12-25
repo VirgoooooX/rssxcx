@@ -4,10 +4,19 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 06:43:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 14:25:58 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 596期：奥迪 Q6L e-tron 冬日驾享之旅]]></title>
+            <description><![CDATA[从 625 米深的峡谷到 2500 米的高山草甸，一台奥迪 Q6L e-tron，一趟真实的冬季长途。
+
+续航打几折？冻一夜掉不掉电？答案都在视频里。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/25/f1fd0202612251438557226.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/31536</link>
+            <guid isPermaLink="false">xchuxing:2:31536</guid>
+            <pubDate>Fri, 25 Dec 2026 07:04:18 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[售价 10.98 万 埃安 N60 510 Pro 上市]]></title>
             <description><![CDATA[日前，埃安 N60 510 Pro 上市。售价 10.98 万，焕新价为 9.98 万。外观方面，埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/25/a9c32202612251051404315.jpg">]]></description>
@@ -84,13 +93,6 @@
             <link>https://www.xchuxing.com/article/182251</link>
             <guid isPermaLink="false">xchuxing:1:182251</guid>
             <pubDate>Wed, 23 Dec 2026 14:30:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[宝马 i4 正式停产]]></title>
-            <description><![CDATA[日前，宝马 i4 已于 12 月在慕尼黑工厂完成最后一台整车下线，宝马官方已明确这款纯电掀背轿跑停产。宝马 i4 于 2021 年 11 月在海外正式开启交付，<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/23/4b5e7202612232217168137.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/182250</link>
-            <guid isPermaLink="false">xchuxing:1:182250</guid>
-            <pubDate>Wed, 23 Dec 2026 14:20:08 GMT</pubDate>
         </item>
     </channel>
 </rss>
