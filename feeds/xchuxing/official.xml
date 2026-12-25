@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 00:27:40 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 06:43:09 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[售价 10.98 万 埃安 N60 510 Pro 上市]]></title>
+            <description><![CDATA[日前，埃安 N60 510 Pro 上市。售价 10.98 万，焕新价为 9.98 万。外观方面，埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/25/a9c32202612251051404315.jpg">]]></description>
+            <link>https://www.xchuxing.com/article/182303</link>
+            <guid isPermaLink="false">xchuxing:1:182303</guid>
+            <pubDate>Fri, 25 Dec 2026 02:59:02 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[新出行图文详解 278期：一文看懂蔚来全新 ET5T 对比老款的核心升级点]]></title>
             <description><![CDATA[作为国内纯电旅行车的代表之一，蔚来 ET5T 凭借出色的设计与均衡的产品力，一直是不少旅行车爱好者的首选。而在刚刚落幕的 NIO Day 2026 上，全新 E<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/24/611c5202612241948253951.png">]]></description>
@@ -84,13 +91,6 @@
             <link>https://www.xchuxing.com/article/182250</link>
             <guid isPermaLink="false">xchuxing:1:182250</guid>
             <pubDate>Wed, 23 Dec 2026 14:20:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[南方人的东北初体验——Audi冬季全场景体验]]></title>
-            <description><![CDATA[南方人看雪是不是相当于北方人看海？这次几乎跨越整个中国，从广东到黑龙江，在冰雪路面参加Audi冬季全场景体验，从城区和高快辅助驾驶、非铺装道路、冰雪测试场地，实际体验下这台AudiE7X。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/23/8960920261223182359570.jpg">]]></description>
-            <link>https://www.xchuxing.com/video/31440</link>
-            <guid isPermaLink="false">xchuxing:2:31440</guid>
-            <pubDate>Wed, 23 Dec 2026 10:24:08 GMT</pubDate>
         </item>
     </channel>
 </rss>
