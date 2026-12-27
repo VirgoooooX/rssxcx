@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 06:11:51 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 13:45:54 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[1-11 月汽车制造业利润下降 28.5%]]></title>
+            <description><![CDATA[日前，国家统计局发布 2026 年 1-11 月份全国规模以上工业企业利润数据。其中提到汽车制造业 1-11 月利润情况，1-11 月汽车制造业利润下降 28.<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/27/f0e1a202612272134458666.png">]]></description>
+            <link>https://www.xchuxing.com/article/182388</link>
+            <guid isPermaLink="false">xchuxing:1:182388</guid>
+            <pubDate>Sun, 27 Dec 2026 13:38:58 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[元戎启行累计融资已超 30 亿元]]></title>
             <description><![CDATA[日前，元戎启行传出新的大额融资进展。过去一年，元戎启行累计融资已超过 30 亿元。几乎同一时间，基于消费级量产车打造的新一代 Robotaxi 在深圳启动示范应<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/26/5e9f5202612262041251451.png">]]></description>
@@ -58,27 +65,6 @@
             <link>https://www.xchuxing.com/video/31536</link>
             <guid isPermaLink="false">xchuxing:2:31536</guid>
             <pubDate>Fri, 25 Dec 2026 07:04:18 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[售价 10.98 万 埃安 N60 510 Pro 上市]]></title>
-            <description><![CDATA[日前，埃安 N60 510 Pro 上市。售价 10.98 万，焕新价为 9.98 万。外观方面，埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/25/a9c32202612251051404315.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/182303</link>
-            <guid isPermaLink="false">xchuxing:1:182303</guid>
-            <pubDate>Fri, 25 Dec 2026 02:59:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行图文详解 278期：一文看懂蔚来全新 ET5T 对比老款的核心升级点]]></title>
-            <description><![CDATA[作为国内纯电旅行车的代表之一，蔚来 ET5T 凭借出色的设计与均衡的产品力，一直是不少旅行车爱好者的首选。而在刚刚落幕的 NIO Day 2026 上，全新 E<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/24/611c5202612241948253951.png">]]></description>
-            <link>https://www.xchuxing.com/article/182220</link>
-            <guid isPermaLink="false">xchuxing:1:182220</guid>
-            <pubDate>Thu, 24 Dec 2026 16:10:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[小米子公司 7.79 亿港元入股中创新航]]></title>
-            <description><![CDATA[据港交所公告，中创新航于 12 月 23 日交易时段后与小米集团全资子公司 Green Better Limited 订立认购协议，拟按每股 10.55 港元配<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/24/230ae202612242126347806.png">]]></description>
-            <link>https://www.xchuxing.com/article/182293</link>
-            <guid isPermaLink="false">xchuxing:1:182293</guid>
-            <pubDate>Thu, 24 Dec 2026 13:28:38 GMT</pubDate>
         </item>
     </channel>
 </rss>
