@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 21:16:08 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 03:49:27 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 600期：低时延带来的掌控感 体验蔚来NWM 3.0]]></title>
+            <description><![CDATA[蔚来世界模型NWM3.0终于迎来大版本的更新，这次更新后感受最明显的一点就是低时延带来的体验！<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/29/32a01202612291016414037.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/31764</link>
+            <guid isPermaLink="false">xchuxing:2:31764</guid>
+            <pubDate>Tue, 29 Dec 2026 02:18:26 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[XCX 续航体验 92期：宝马新世代 iX3 纯电续航及充电测试]]></title>
             <description><![CDATA[测了这么多国产新车，大家应该也知道国内新能源的续航和充电都是什么水准。那这一次我们借到宝马新世代 iX3，就让我们一起来看看，外国车企最新的纯电车型到了什么水平<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/21/380df202612211335251204.png">]]></description>
@@ -70,13 +77,6 @@
             <link>https://www.xchuxing.com/video/31689</link>
             <guid isPermaLink="false">xchuxing:2:31689</guid>
             <pubDate>Sun, 27 Dec 2026 14:52:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[募资约 20 亿 卫蓝新能源完成 Pre-IPO 轮融资]]></title>
-            <description><![CDATA[日前，北京卫蓝新能源科技股份有限公司顺利完成 Pre-IPO 轮融资 ，合计募集资金约20 亿元，并完成工商变更，注册资本增加到 45,176.0185 万元<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/27/5563c202612272159534443.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/182391</link>
-            <guid isPermaLink="false">xchuxing:1:182391</guid>
-            <pubDate>Sun, 27 Dec 2026 14:03:46 GMT</pubDate>
         </item>
     </channel>
 </rss>
