@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 15:28:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 21:34:00 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[OTA 速览 | NWM 3.0 与 NOMI 4.0 一同上车 蔚来「Cedar 雪松 2.0.0」核心变化梳理]]></title>
+            <description><![CDATA[NIO IN 2026 蔚来创新科技日上，世界模型 NWM 3.0 与全场景情感智能 NOMI Intelligence 4.0 的亮相，吊足了不少蔚来用户的胃<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/30/2aead202612301457165043.png">]]></description>
+            <link>https://www.xchuxing.com/article/182468</link>
+            <guid isPermaLink="false">xchuxing:1:182468</guid>
+            <pubDate>Wed, 30 Dec 2026 15:58:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[两厢造型 菲亚特即将发布全新纯电车型]]></title>
             <description><![CDATA[日前，Stellantis 集团宣布将于 1 月 8 日在比利时布鲁塞尔车展上正式揭晓一款菲亚特新车。从预告来看，新车将会是一台纯电小型车辆，将采用两厢的造型设<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/30/b47b6202612301846483625.png">]]></description>
@@ -72,20 +79,6 @@
             <link>https://www.xchuxing.com/video/31713</link>
             <guid isPermaLink="false">xchuxing:2:31713</guid>
             <pubDate>Tue, 29 Dec 2026 13:30:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[适配多形态 福耀发布车载全彩光交互产品]]></title>
-            <description><![CDATA[日前，福耀发布 Chrolight·流光系列产品，涵盖全景天幕、遮阳帘、侧窗及前后挡风玻璃，并建成首条应用于车载透明显示玻璃的 AM Mini LED 全彩显示<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/29/d1460202612292006454183.png">]]></description>
-            <link>https://www.xchuxing.com/article/182500</link>
-            <guid isPermaLink="false">xchuxing:1:182500</guid>
-            <pubDate>Tue, 29 Dec 2026 12:09:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[日本自动驾驶汽车或将不再强制配备方向盘]]></title>
-            <description><![CDATA[日前，日本交通部表示将引入全球首个自动驾驶系统国际标准，并同步修改相关法规。新标准中，符合条件的无人驾驶汽车不再被强制要求配备方向盘、加速踏板、制动踏板及后视镜<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/29/15cf9202612291708266334.png">]]></description>
-            <link>https://www.xchuxing.com/article/182493</link>
-            <guid isPermaLink="false">xchuxing:1:182493</guid>
-            <pubDate>Tue, 29 Dec 2026 09:11:52 GMT</pubDate>
         </item>
     </channel>
 </rss>
