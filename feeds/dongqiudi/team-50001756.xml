@@ -1,12 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[巴塞罗那 - 懂球帝球队新闻]]></title>
-        <description><![CDATA[巴塞罗那 的最新相关新闻，来源：懂球帝。]]></description>
+        <title><![CDATA[巴塞罗那_巴塞罗那赛程_巴塞罗那阵容名单_巴塞罗那最新新闻资讯 - 懂球帝球队新闻]]></title>
+        <description><![CDATA[巴塞罗那_巴塞罗那赛程_巴塞罗那阵容名单_巴塞罗那最新新闻资讯 的最新相关新闻，来源：懂球帝。]]></description>
         <link>https://www.dongqiudi.com/team/50001756</link>
+        <image>
+            <url>https://sd.qunliao.info/fastdfs7/M00/66/E2/rBUBsmYmBYWAHCF1AABF6P632AI376.png</url>
+            <title>巴塞罗那_巴塞罗那赛程_巴塞罗那阵容名单_巴塞罗那最新新闻资讯 - 懂球帝球队新闻</title>
+            <link>https://www.dongqiudi.com/team/50001756</link>
+        </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 19:26:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 00:53:14 GMT</lastBuildDate>
         <language><![CDATA[zh-CN]]></language>
         <ttl>30</ttl>
+        <item>
+            <title><![CDATA[伯纳乌想办2030世界杯决赛，却差1703个座位]]></title>
+            <description><![CDATA[<p><img src="https://bdimg7.qunliao.info/fastdfs7/M00/61/CE/800x600/crop/-/rBUBsms0VCyALBaAAAUCmXDQjUI149.jpg" alt="" /></p>]]></description>
+            <link>https://m.dongqiudi.com/article/6794354.html</link>
+            <guid isPermaLink="false">dongqiudi:team:50001756:6794354</guid>
+            <category><![CDATA[足球]]></category>
+            <pubDate>Wed, 30 Dec 2026 00:45:59 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[每日体育报：库巴西获加泰足球年度最佳球员奖]]></title>
             <description><![CDATA[<p><img src="https://bdimg7.qunliao.info/fastdfs7/M00/61/B5/800x600/crop/-/rBUBsmsz_nOAG8RzAAF3cJVyAGY755.jpg" alt="" /></p>]]></description>
@@ -381,26 +394,6 @@
             <category><![CDATA[足球]]></category>
             <category><![CDATA[西甲]]></category>
             <pubDate>Tue, 29 Dec 2026 03:15:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[记者：巴萨拒绝巴尔德三份租借请求和两份报价]]></title>
-            <description><![CDATA[<p><img src="https://bdimg7.qunliao.info/fastdfs8/M00/56/DE/800x600/crop/-/rBXRn2szJPCAbhM8ABAAndqzHI0817.jpg" alt="" /></p>]]></description>
-            <link>https://m.dongqiudi.com/article/6791972.html</link>
-            <guid isPermaLink="false">dongqiudi:team:50001756:6791972</guid>
-            <category><![CDATA[足球]]></category>
-            <category><![CDATA[英超]]></category>
-            <category><![CDATA[意甲]]></category>
-            <category><![CDATA[西甲]]></category>
-            <pubDate>Tue, 29 Dec 2026 03:11:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2026年度西甲最佳阵容（根据Sofascore...]]></title>
-            <description><![CDATA[<p><img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/9C/800x600/crop/-/rBUC6GszDseAP-sjABw9w1r_X7g912.jpg" alt="" /></p>]]></description>
-            <link>https://m.dongqiudi.com/article/6791866.html</link>
-            <guid isPermaLink="false">dongqiudi:team:50001756:6791866</guid>
-            <category><![CDATA[足球]]></category>
-            <category><![CDATA[西甲]]></category>
-            <pubDate>Tue, 29 Dec 2026 01:37:54 GMT</pubDate>
         </item>
     </channel>
 </rss>
