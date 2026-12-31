@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 02:02:49 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 09:40:20 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[自驾寻味两不误，魏牌 V9X EV 把广府烟火装上车]]></title>
+            <description><![CDATA[以前，在老城区自驾和觅食像天平两端，窄巷会车掉头总让人头疼；魏牌 V9X EV 用后轮转向、智能座舱和大空间一次解决。美食放前备箱、朋友坐车内，寻味之旅轻松上路。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/31/c157b202612311701201214.png">]]></description>
+            <link>https://www.xchuxing.com/video/31919</link>
+            <guid isPermaLink="false">xchuxing:2:31919</guid>
+            <pubDate>Thu, 31 Dec 2026 09:02:41 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[OTA 速览 | NWM 3.0 与 NOMI 4.0 一同上车 蔚来「Cedar 雪松 2.0.0」核心变化梳理]]></title>
             <description><![CDATA[NIO IN 2026 蔚来创新科技日上，世界模型 NWM 3.0 与全场景情感智能 NOMI Intelligence 4.0 的亮相，吊足了不少蔚来用户的胃<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/30/2aead202612301457165043.png">]]></description>
@@ -65,20 +72,6 @@
             <link>https://www.xchuxing.com/article/182506</link>
             <guid isPermaLink="false">xchuxing:1:182506</guid>
             <pubDate>Tue, 29 Dec 2026 14:38:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[售价 53.99-100.99 万元 腾势Z正式上市]]></title>
-            <description><![CDATA[12 月 29 日，腾势Z正式上市，新车售价 53.99-100.99 万元，共推出三款车型配置。此外，赛道版车型享受专属权益，包括终身免费闪充权益、2次赛道课<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/29/13e7f202612292142236080.jpg">]]></description>
-            <link>https://www.xchuxing.com/article/182499</link>
-            <guid isPermaLink="false">xchuxing:1:182499</guid>
-            <pubDate>Tue, 29 Dec 2026 13:42:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行视频 599期：大个动态体验腾势 Z]]></title>
-            <description><![CDATA[腾势 Z 既能够给到了跑车该有的运动体验，又能够给到了在一般跑车上感受不到的舒适体验。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/28/a56d220261228164843313.png">]]></description>
-            <link>https://www.xchuxing.com/video/31713</link>
-            <guid isPermaLink="false">xchuxing:2:31713</guid>
-            <pubDate>Tue, 29 Dec 2026 13:30:01 GMT</pubDate>
         </item>
     </channel>
 </rss>
