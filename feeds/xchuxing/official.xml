@@ -4,10 +4,17 @@
         <description><![CDATA[新出行官方频道最新资讯]]></description>
         <link>https://www.xchuxing.com/official</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 11:59:32 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 19:35:33 GMT</lastBuildDate>
         <atom:link href="https://virgooooox.github.io/rssxcx/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[zh-CN]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[新出行视频 602期：Momenta R7表现如何？东风日产NX7冰雪挑战！]]></title>
+            <description><![CDATA[这次我们来到哈尔滨，刚好遇到了一场大雪，来看看东风日产NX7这次能否应对冰雪挑战？R7表现又如何呢？<br><img src="https://s3.xchuxing.com/xchuxing/video/2027/01/02/f0cb0202701020131332048.jpg">]]></description>
+            <link>https://www.xchuxing.com/video/32059</link>
+            <guid isPermaLink="false">xchuxing:2:32059</guid>
+            <pubDate>Fri, 01 Jan 2027 17:32:42 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[极氪 2026 年全年交付 381927 辆]]></title>
             <description><![CDATA[极氪 2026 年全年交付新车 381927 辆，同比增长 70.4%。2026 极氪全年海外销量超 12 万辆， 实现全球五大洲交付，业务覆盖 60 多个国家<br><img src="https://s1.xchuxing.com/xchuxing/article/2027/01/01/a452c20270101170914319.png">]]></description>
@@ -70,26 +77,6 @@
             <link>https://www.xchuxing.com/article/182641</link>
             <guid isPermaLink="false">xchuxing:1:182641</guid>
             <pubDate>Fri, 01 Jan 2027 07:09:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新出行视频 601期：大个动态体验 MINI COOPER 设计师款]]></title>
-            <description><![CDATA[MINI COOPER 设计师款，在外观和内饰设计上有很多小细节点缀，增加了车辆的精致感。
-
-至于动态上，我真的很喜欢开这种富有驾驶乐趣的车型。
-
-但 MINI 如果在城市中慢慢开的话，会感觉底盘有点太硬了。
-
-建议各位在下单前，多去店里试试，找不同的路段开开，看看能不能接受这套悬架的硬度。<br><img src="https://s3.xchuxing.com/xchuxing/video/2026/12/17/d33fa202612171714211318.png">]]></description>
-            <link>https://www.xchuxing.com/video/31165</link>
-            <guid isPermaLink="false">xchuxing:2:31165</guid>
-            <pubDate>Thu, 31 Dec 2026 16:01:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[总额 1100 亿 日本将开启新财年电动汽车补贴]]></title>
-            <description><![CDATA[据外媒报道，日本政府计划对 2026 年 12 月 25 日及以后注册的电动汽车恢复发放补贴。在 2027 财年预算案中，该项“CEV补贴”拨款总额为 1,10<br><img src="https://s1.xchuxing.com/xchuxing/article/2026/12/31/0f90a20261231205950716.png">]]></description>
-            <link>https://www.xchuxing.com/article/182623</link>
-            <guid isPermaLink="false">xchuxing:1:182623</guid>
-            <pubDate>Thu, 31 Dec 2026 13:08:12 GMT</pubDate>
         </item>
     </channel>
 </rss>
